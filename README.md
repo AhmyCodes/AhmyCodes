@@ -4,7 +4,7 @@
 
 ### Applied AI Lead · Office of the CEO · SharkNinja
 
-Hey, I'm Ahmed. I build internal products and automations with the teams who use them. Usually that starts with a conversation about something taking too long, a process that keeps breaking, or an idea worth trying.
+Hey, I'm Ahmed. I build AI powered systems and automations with the teams who use them. Usually that starts with a conversation about something taking too long, a process that keeps breaking, or an idea worth trying.
 
 I like getting into the details, building the first version, and sticking around to make it work in practice. That's the part of forward deployed engineering I enjoy most.
 
